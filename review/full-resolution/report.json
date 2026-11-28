@@ -1,0 +1,4256 @@
+{
+  "toolkit_revision": "b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720",
+  "source_scale": 1,
+  "pages": [
+    {
+      "book": "latomus1607",
+      "image": "n4",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n4/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_5_p1",
+          "book": "latomus1607",
+          "plate": "5",
+          "band": "1",
+          "image": "n4",
+          "region": "b1",
+          "box": "130 138 1439 1173",
+          "angle": "0.0",
+          "pitch": "10.37/9.4",
+          "rows": "60",
+          "cols": "126",
+          "uncertain": "0.171",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_5_p2",
+          "book": "latomus1607",
+          "plate": "5",
+          "band": "2",
+          "image": "n4",
+          "region": "b2",
+          "box": "130 138 1439 1173",
+          "angle": "0.0",
+          "pitch": "10.37/9.4",
+          "rows": "49",
+          "cols": "126",
+          "uncertain": "0.262",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n4_b1",
+            "box": [
+              371,
+              393,
+              4118,
+              3266
+            ],
+            "angle": -1.1500000000000048,
+            "rows": 24,
+            "cols": 220,
+            "pitch_x": 17.03,
+            "pitch_y": 17.03,
+            "threshold": 0.678,
+            "uncertain": 1240,
+            "fill": 0.582,
+            "uncertain_fraction": 0.2348,
+            "grid": "candidates/woodcut/n4_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n4_b2",
+            "box": [
+              371,
+              393,
+              4118,
+              3266
+            ],
+            "angle": -1.1500000000000048,
+            "rows": 62,
+            "cols": 220,
+            "pitch_x": 17.03,
+            "pitch_y": 17.03,
+            "threshold": 0.678,
+            "uncertain": 1552,
+            "fill": 0.349,
+            "uncertain_fraction": 0.1138,
+            "grid": "candidates/woodcut/n4_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n4_b3",
+            "box": [
+              371,
+              393,
+              4118,
+              3266
+            ],
+            "angle": -1.1500000000000048,
+            "rows": 73,
+            "cols": 220,
+            "pitch_x": 17.03,
+            "pitch_y": 17.03,
+            "threshold": 0.678,
+            "uncertain": 4063,
+            "fill": 0.618,
+            "uncertain_fraction": 0.253,
+            "grid": "candidates/woodcut/n4_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n4_b1",
+            "box": [
+              371,
+              393,
+              4118,
+              3266
+            ],
+            "angle": 0.0,
+            "rows": 181,
+            "cols": 220,
+            "pitch_x": 17.02,
+            "pitch_y": 15.91,
+            "threshold": 0.675,
+            "uncertain": 7289,
+            "fill": 0.499,
+            "uncertain_fraction": 0.183,
+            "grid": "candidates/warped/n4_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4735,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n6",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n6/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_7",
+          "book": "latomus1607",
+          "plate": "7",
+          "band": "1",
+          "image": "n6",
+          "region": "b1",
+          "box": "101 123 1321 716",
+          "angle": "0.0",
+          "pitch": "47.08/42.6",
+          "rows": "14",
+          "cols": "26",
+          "uncertain": "0.28",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n6_b1",
+            "box": [
+              278,
+              351,
+              3790,
+              3312
+            ],
+            "angle": -0.4500000000000073,
+            "rows": 45,
+            "cols": 93,
+            "pitch_x": 37.82,
+            "pitch_y": 37.82,
+            "threshold": 0.631,
+            "uncertain": 802,
+            "fill": 0.579,
+            "uncertain_fraction": 0.1916,
+            "grid": "candidates/woodcut/n6_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n6_b2",
+            "box": [
+              278,
+              351,
+              3790,
+              3312
+            ],
+            "angle": -0.4500000000000073,
+            "rows": 28,
+            "cols": 92,
+            "pitch_x": 37.82,
+            "pitch_y": 37.82,
+            "threshold": 0.631,
+            "uncertain": 671,
+            "fill": 0.627,
+            "uncertain_fraction": 0.2605,
+            "grid": "candidates/woodcut/n6_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n6_b1",
+            "box": [
+              278,
+              351,
+              3790,
+              3312
+            ],
+            "angle": 0.0,
+            "rows": 6,
+            "cols": 64,
+            "pitch_x": 54.88,
+            "pitch_y": 49.39,
+            "threshold": 0.635,
+            "uncertain": 62,
+            "fill": 0.443,
+            "uncertain_fraction": 0.1615,
+            "grid": "candidates/warped/n6_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n6_b2",
+            "box": [
+              278,
+              351,
+              3790,
+              3312
+            ],
+            "angle": 0.0,
+            "rows": 53,
+            "cols": 63,
+            "pitch_x": 54.88,
+            "pitch_y": 49.39,
+            "threshold": 0.635,
+            "uncertain": 773,
+            "fill": 0.616,
+            "uncertain_fraction": 0.2315,
+            "grid": "candidates/warped/n6_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4685,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n8",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n8/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_9_p1",
+          "book": "latomus1607",
+          "plate": "9",
+          "band": "1",
+          "image": "n8",
+          "region": "b1",
+          "box": "109 118 1326 682",
+          "angle": "0.0",
+          "pitch": "8.58/7.94",
+          "rows": "71",
+          "cols": "142",
+          "uncertain": "0.177",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_9_p2",
+          "book": "latomus1607",
+          "plate": "9",
+          "band": "2",
+          "image": "n8",
+          "region": "b2",
+          "box": "122 705 1337 1132",
+          "angle": "0.0",
+          "pitch": "8.37/8.4",
+          "rows": "51",
+          "cols": "145",
+          "uncertain": "0.178",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n8_b1",
+            "box": [
+              312,
+              336,
+              3826,
+              3261
+            ],
+            "angle": -0.800000000000006,
+            "rows": 33,
+            "cols": 143,
+            "pitch_x": 24.43,
+            "pitch_y": 24.43,
+            "threshold": 0.639,
+            "uncertain": 847,
+            "fill": 0.59,
+            "uncertain_fraction": 0.1795,
+            "grid": "candidates/woodcut/n8_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n8_b2",
+            "box": [
+              312,
+              336,
+              3826,
+              3261
+            ],
+            "angle": -0.800000000000006,
+            "rows": 27,
+            "cols": 143,
+            "pitch_x": 24.43,
+            "pitch_y": 24.43,
+            "threshold": 0.639,
+            "uncertain": 731,
+            "fill": 0.652,
+            "uncertain_fraction": 0.1893,
+            "grid": "candidates/woodcut/n8_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n8_b3",
+            "box": [
+              312,
+              336,
+              3826,
+              3261
+            ],
+            "angle": -0.800000000000006,
+            "rows": 25,
+            "cols": 143,
+            "pitch_x": 24.43,
+            "pitch_y": 24.43,
+            "threshold": 0.639,
+            "uncertain": 559,
+            "fill": 0.569,
+            "uncertain_fraction": 0.1564,
+            "grid": "candidates/woodcut/n8_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n8_b4",
+            "box": [
+              312,
+              336,
+              3826,
+              3261
+            ],
+            "angle": -0.800000000000006,
+            "rows": 6,
+            "cols": 143,
+            "pitch_x": 24.43,
+            "pitch_y": 24.43,
+            "threshold": 0.639,
+            "uncertain": 168,
+            "fill": 0.649,
+            "uncertain_fraction": 0.1958,
+            "grid": "candidates/woodcut/n8_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n8_b5",
+            "box": [
+              312,
+              336,
+              3826,
+              3261
+            ],
+            "angle": -0.800000000000006,
+            "rows": 13,
+            "cols": 143,
+            "pitch_x": 24.43,
+            "pitch_y": 24.43,
+            "threshold": 0.639,
+            "uncertain": 317,
+            "fill": 0.65,
+            "uncertain_fraction": 0.1705,
+            "grid": "candidates/woodcut/n8_b5.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n8_b6",
+            "box": [
+              312,
+              336,
+              3826,
+              3261
+            ],
+            "angle": -0.800000000000006,
+            "rows": 5,
+            "cols": 143,
+            "pitch_x": 24.43,
+            "pitch_y": 24.43,
+            "threshold": 0.639,
+            "uncertain": 82,
+            "fill": 0.155,
+            "uncertain_fraction": 0.1147,
+            "grid": "candidates/woodcut/n8_b6.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n8_b1",
+            "box": [
+              312,
+              336,
+              3826,
+              3261
+            ],
+            "angle": 0.0,
+            "rows": 117,
+            "cols": 145,
+            "pitch_x": 24.43,
+            "pitch_y": 24.76,
+            "threshold": 0.639,
+            "uncertain": 2689,
+            "fill": 0.6,
+            "uncertain_fraction": 0.1585,
+            "grid": "candidates/warped/n8_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4685,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n10",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n10/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_11_p1",
+          "book": "latomus1607",
+          "plate": "11",
+          "band": "1",
+          "image": "n10",
+          "region": "b1",
+          "box": "142 173 1358 571",
+          "angle": "0.0",
+          "pitch": "9.08/9.27",
+          "rows": "43",
+          "cols": "134",
+          "uncertain": "0.231",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_11_p2",
+          "book": "latomus1607",
+          "plate": "11",
+          "band": "2",
+          "image": "n10",
+          "region": "b2",
+          "box": "151 590 1366 837",
+          "angle": "0.0",
+          "pitch": "11.81/11.36",
+          "rows": "22",
+          "cols": "99",
+          "uncertain": "0.266",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_11_p3",
+          "book": "latomus1607",
+          "plate": "11",
+          "band": "3",
+          "image": "n10",
+          "region": "b3",
+          "box": "151 851 1370 1140",
+          "angle": "0.0",
+          "pitch": "9.54/10.23",
+          "rows": "28",
+          "cols": "127",
+          "uncertain": "0.184",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n10_b1",
+            "box": [
+              403,
+              329,
+              3915,
+              3261
+            ],
+            "angle": -0.9000000000000057,
+            "rows": 6,
+            "cols": 168,
+            "pitch_x": 21.25,
+            "pitch_y": 21.25,
+            "threshold": 0.62,
+            "uncertain": 105,
+            "fill": 0.233,
+            "uncertain_fraction": 0.1042,
+            "grid": "candidates/woodcut/n10_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n10_b2",
+            "box": [
+              403,
+              329,
+              3915,
+              3261
+            ],
+            "angle": -0.9000000000000057,
+            "rows": 50,
+            "cols": 168,
+            "pitch_x": 21.25,
+            "pitch_y": 21.25,
+            "threshold": 0.62,
+            "uncertain": 1221,
+            "fill": 0.673,
+            "uncertain_fraction": 0.1454,
+            "grid": "candidates/woodcut/n10_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n10_b3",
+            "box": [
+              403,
+              329,
+              3915,
+              3261
+            ],
+            "angle": -0.9000000000000057,
+            "rows": 75,
+            "cols": 168,
+            "pitch_x": 21.25,
+            "pitch_y": 21.25,
+            "threshold": 0.62,
+            "uncertain": 1688,
+            "fill": 0.564,
+            "uncertain_fraction": 0.134,
+            "grid": "candidates/woodcut/n10_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n10_b1",
+            "box": [
+              403,
+              329,
+              3915,
+              3261
+            ],
+            "angle": 0.0,
+            "rows": 111,
+            "cols": 135,
+            "pitch_x": 25.99,
+            "pitch_y": 26.53,
+            "threshold": 0.62,
+            "uncertain": 2445,
+            "fill": 0.595,
+            "uncertain_fraction": 0.1632,
+            "grid": "candidates/warped/n10_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4845,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n13",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n13/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_14_p3",
+          "book": "latomus1607",
+          "plate": "14",
+          "band": "3",
+          "image": "n13",
+          "region": "b3",
+          "box": "293 188 1550 1236",
+          "angle": "0.0",
+          "pitch": "8.91/9.26",
+          "rows": "41",
+          "cols": "137",
+          "uncertain": "0.125",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n13_b1",
+            "box": [
+              838,
+              526,
+              4429,
+              3531
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 102,
+            "cols": 137,
+            "pitch_x": 26.45,
+            "pitch_y": 26.45,
+            "threshold": 0.565,
+            "uncertain": 2933,
+            "fill": 0.673,
+            "uncertain_fraction": 0.2099,
+            "grid": "candidates/woodcut/n13_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n13_b1",
+            "box": [
+              838,
+              526,
+              4429,
+              3531
+            ],
+            "angle": 0.0,
+            "rows": 4,
+            "cols": 139,
+            "pitch_x": 25.45,
+            "pitch_y": 26.46,
+            "threshold": 0.584,
+            "uncertain": 39,
+            "fill": 0.626,
+            "uncertain_fraction": 0.0701,
+            "grid": "candidates/warped/n13_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n13_b2",
+            "box": [
+              838,
+              526,
+              4429,
+              3531
+            ],
+            "angle": 0.0,
+            "rows": 97,
+            "cols": 139,
+            "pitch_x": 25.45,
+            "pitch_y": 26.46,
+            "threshold": 0.584,
+            "uncertain": 2122,
+            "fill": 0.656,
+            "uncertain_fraction": 0.1574,
+            "grid": "candidates/warped/n13_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n13_b3",
+            "box": [
+              838,
+              526,
+              4429,
+              3531
+            ],
+            "angle": 0.0,
+            "rows": 4,
+            "cols": 138,
+            "pitch_x": 25.45,
+            "pitch_y": 26.46,
+            "threshold": 0.584,
+            "uncertain": 164,
+            "fill": 0.851,
+            "uncertain_fraction": 0.2971,
+            "grid": "candidates/warped/n13_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n13_b4",
+            "box": [
+              838,
+              526,
+              4429,
+              3531
+            ],
+            "angle": 0.0,
+            "rows": 5,
+            "cols": 139,
+            "pitch_x": 25.45,
+            "pitch_y": 26.46,
+            "threshold": 0.584,
+            "uncertain": 77,
+            "fill": 0.683,
+            "uncertain_fraction": 0.1108,
+            "grid": "candidates/warped/n13_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4762,
+        3901
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n15",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n15/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_16",
+          "book": "latomus1607",
+          "plate": "16",
+          "band": "1",
+          "image": "n15",
+          "region": "b1",
+          "box": "301 217 1551 1297",
+          "angle": "0.0",
+          "pitch": "19.22/19.29",
+          "rows": "51",
+          "cols": "66",
+          "uncertain": "0.27",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n15_b1",
+            "box": [
+              858,
+              610,
+              4432,
+              3538
+            ],
+            "angle": -0.800000000000006,
+            "rows": 28,
+            "cols": 96,
+            "pitch_x": 36.34,
+            "pitch_y": 36.34,
+            "threshold": 0.557,
+            "uncertain": 538,
+            "fill": 0.708,
+            "uncertain_fraction": 0.2001,
+            "grid": "candidates/woodcut/n15_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n15_b2",
+            "box": [
+              858,
+              610,
+              4432,
+              3538
+            ],
+            "angle": -0.800000000000006,
+            "rows": 29,
+            "cols": 96,
+            "pitch_x": 36.34,
+            "pitch_y": 36.34,
+            "threshold": 0.557,
+            "uncertain": 654,
+            "fill": 0.658,
+            "uncertain_fraction": 0.2349,
+            "grid": "candidates/woodcut/n15_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n15_b3",
+            "box": [
+              858,
+              610,
+              4432,
+              3538
+            ],
+            "angle": -0.800000000000006,
+            "rows": 14,
+            "cols": 95,
+            "pitch_x": 36.34,
+            "pitch_y": 36.34,
+            "threshold": 0.557,
+            "uncertain": 224,
+            "fill": 0.765,
+            "uncertain_fraction": 0.1684,
+            "grid": "candidates/woodcut/n15_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n15_b1",
+            "box": [
+              858,
+              610,
+              4432,
+              3538
+            ],
+            "angle": 0.0,
+            "rows": 73,
+            "cols": 107,
+            "pitch_x": 33.3,
+            "pitch_y": 31.55,
+            "threshold": 0.553,
+            "uncertain": 1378,
+            "fill": 0.695,
+            "uncertain_fraction": 0.1764,
+            "grid": "candidates/warped/n15_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n15_b2",
+            "box": [
+              858,
+              610,
+              4432,
+              3538
+            ],
+            "angle": 0.0,
+            "rows": 18,
+            "cols": 107,
+            "pitch_x": 33.3,
+            "pitch_y": 31.55,
+            "threshold": 0.553,
+            "uncertain": 389,
+            "fill": 0.717,
+            "uncertain_fraction": 0.202,
+            "grid": "candidates/warped/n15_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4762,
+        3901
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n19",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n19/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_20_p1",
+          "book": "latomus1607",
+          "plate": "20",
+          "band": "1",
+          "image": "n19",
+          "region": "b1",
+          "box": "347 213 1546 741",
+          "angle": "0.0",
+          "pitch": "10.14/10.17",
+          "rows": "53",
+          "cols": "117",
+          "uncertain": "0.229",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_20_p2",
+          "book": "latomus1607",
+          "plate": "20",
+          "band": "2",
+          "image": "n19",
+          "region": "b2",
+          "box": "350 782 1546 1219",
+          "angle": "0.0",
+          "pitch": "10.11/10.28",
+          "rows": "43",
+          "cols": "117",
+          "uncertain": "0.224",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n19_b1",
+            "box": [
+              988,
+              608,
+              4417,
+              3490
+            ],
+            "angle": 0.1999999999999904,
+            "rows": 57,
+            "cols": 118,
+            "pitch_x": 28.93,
+            "pitch_y": 28.93,
+            "threshold": 0.643,
+            "uncertain": 1287,
+            "fill": 0.597,
+            "uncertain_fraction": 0.1913,
+            "grid": "candidates/woodcut/n19_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n19_b2",
+            "box": [
+              988,
+              608,
+              4417,
+              3490
+            ],
+            "angle": 0.1999999999999904,
+            "rows": 42,
+            "cols": 117,
+            "pitch_x": 28.93,
+            "pitch_y": 28.93,
+            "threshold": 0.643,
+            "uncertain": 1019,
+            "fill": 0.592,
+            "uncertain_fraction": 0.2074,
+            "grid": "candidates/woodcut/n19_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n19_b1",
+            "box": [
+              988,
+              608,
+              4417,
+              3490
+            ],
+            "angle": 0.0,
+            "rows": 99,
+            "cols": 118,
+            "pitch_x": 28.86,
+            "pitch_y": 29.44,
+            "threshold": 0.639,
+            "uncertain": 2274,
+            "fill": 0.578,
+            "uncertain_fraction": 0.1947,
+            "grid": "candidates/warped/n19_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4762,
+        3901
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n20",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n20/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_21_p1",
+          "book": "latomus1607",
+          "plate": "21",
+          "band": "1",
+          "image": "n20",
+          "region": "b1",
+          "box": "118 214 1337 536",
+          "angle": "0.0",
+          "pitch": "20.74/18.41",
+          "rows": "17",
+          "cols": "59",
+          "uncertain": "0.382",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_21_p2",
+          "book": "latomus1607",
+          "plate": "21",
+          "band": "2",
+          "image": "n20",
+          "region": "b2",
+          "box": "126 560 1345 886",
+          "angle": "0.0",
+          "pitch": "16.24/21.09",
+          "rows": "15",
+          "cols": "75",
+          "uncertain": "0.324",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_21_p3",
+          "book": "latomus1607",
+          "plate": "21",
+          "band": "3",
+          "image": "n20",
+          "region": "b3",
+          "box": "133 903 1352 1111",
+          "angle": "0.0",
+          "pitch": "14.76/14.72",
+          "rows": "14",
+          "cols": "81",
+          "uncertain": "0.34",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n20_b1",
+            "box": [
+              329,
+              433,
+              3861,
+              3358
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 16,
+            "cols": 78,
+            "pitch_x": 44.51,
+            "pitch_y": 44.51,
+            "threshold": 0.663,
+            "uncertain": 330,
+            "fill": 0.711,
+            "uncertain_fraction": 0.2644,
+            "grid": "candidates/woodcut/n20_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n20_b2",
+            "box": [
+              329,
+              433,
+              3861,
+              3358
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 18,
+            "cols": 77,
+            "pitch_x": 44.51,
+            "pitch_y": 44.51,
+            "threshold": 0.663,
+            "uncertain": 306,
+            "fill": 0.71,
+            "uncertain_fraction": 0.2208,
+            "grid": "candidates/woodcut/n20_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n20_b3",
+            "box": [
+              329,
+              433,
+              3861,
+              3358
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 5,
+            "cols": 77,
+            "pitch_x": 44.51,
+            "pitch_y": 44.51,
+            "threshold": 0.663,
+            "uncertain": 112,
+            "fill": 0.691,
+            "uncertain_fraction": 0.2909,
+            "grid": "candidates/woodcut/n20_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n20_b1",
+            "box": [
+              329,
+              433,
+              3861,
+              3358
+            ],
+            "angle": 0.0,
+            "rows": 62,
+            "cols": 81,
+            "pitch_x": 42.93,
+            "pitch_y": 34.67,
+            "threshold": 0.643,
+            "uncertain": 911,
+            "fill": 0.636,
+            "uncertain_fraction": 0.1814,
+            "grid": "candidates/warped/n20_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n20_b2",
+            "box": [
+              329,
+              433,
+              3861,
+              3358
+            ],
+            "angle": 0.0,
+            "rows": 10,
+            "cols": 80,
+            "pitch_x": 42.93,
+            "pitch_y": 34.67,
+            "threshold": 0.643,
+            "uncertain": 209,
+            "fill": 0.743,
+            "uncertain_fraction": 0.2612,
+            "grid": "candidates/warped/n20_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n20_b3",
+            "box": [
+              329,
+              433,
+              3861,
+              3358
+            ],
+            "angle": 0.0,
+            "rows": 7,
+            "cols": 81,
+            "pitch_x": 42.93,
+            "pitch_y": 34.67,
+            "threshold": 0.643,
+            "uncertain": 53,
+            "fill": 0.423,
+            "uncertain_fraction": 0.0935,
+            "grid": "candidates/warped/n20_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4845,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n22",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n22/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_23_p1",
+          "book": "latomus1607",
+          "plate": "23",
+          "band": "1",
+          "image": "n22",
+          "region": "b1",
+          "box": "135 222 1339 651",
+          "angle": "0.0",
+          "pitch": "11.26/9.56",
+          "rows": "45",
+          "cols": "106",
+          "uncertain": "0.237",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_23_p2",
+          "book": "latomus1607",
+          "plate": "23",
+          "band": "2",
+          "image": "n22",
+          "region": "b2",
+          "box": "0 501 1614 1337",
+          "angle": "0.0",
+          "pitch": "9.39/9.39",
+          "rows": "82",
+          "cols": "172",
+          "uncertain": "0.139",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_23_p3",
+          "book": "latomus1607",
+          "plate": "23",
+          "band": "3",
+          "image": "n22",
+          "region": "b3",
+          "box": "140 672 1342 1162",
+          "angle": "0.0",
+          "pitch": "9.38/7.7",
+          "rows": "63",
+          "cols": "128",
+          "uncertain": "0.176",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n22_b1",
+            "box": [
+              385,
+              461,
+              3834,
+              3320
+            ],
+            "angle": -0.5500000000000069,
+            "rows": 47,
+            "cols": 126,
+            "pitch_x": 26.95,
+            "pitch_y": 26.95,
+            "threshold": 0.627,
+            "uncertain": 1173,
+            "fill": 0.577,
+            "uncertain_fraction": 0.1981,
+            "grid": "candidates/woodcut/n22_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n22_b2",
+            "box": [
+              385,
+              461,
+              3834,
+              3320
+            ],
+            "angle": -0.5500000000000069,
+            "rows": 22,
+            "cols": 126,
+            "pitch_x": 26.95,
+            "pitch_y": 26.95,
+            "threshold": 0.627,
+            "uncertain": 458,
+            "fill": 0.54,
+            "uncertain_fraction": 0.1652,
+            "grid": "candidates/woodcut/n22_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n22_b3",
+            "box": [
+              385,
+              461,
+              3834,
+              3320
+            ],
+            "angle": -0.5500000000000069,
+            "rows": 10,
+            "cols": 128,
+            "pitch_x": 26.95,
+            "pitch_y": 26.95,
+            "threshold": 0.627,
+            "uncertain": 214,
+            "fill": 0.652,
+            "uncertain_fraction": 0.1672,
+            "grid": "candidates/woodcut/n22_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n22_b4",
+            "box": [
+              385,
+              461,
+              3834,
+              3320
+            ],
+            "angle": -0.5500000000000069,
+            "rows": 19,
+            "cols": 128,
+            "pitch_x": 26.95,
+            "pitch_y": 26.95,
+            "threshold": 0.627,
+            "uncertain": 444,
+            "fill": 0.569,
+            "uncertain_fraction": 0.1826,
+            "grid": "candidates/woodcut/n22_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n22_b1",
+            "box": [
+              385,
+              461,
+              3834,
+              3320
+            ],
+            "angle": 0.0,
+            "rows": 94,
+            "cols": 119,
+            "pitch_x": 29.31,
+            "pitch_y": 29.71,
+            "threshold": 0.635,
+            "uncertain": 2168,
+            "fill": 0.593,
+            "uncertain_fraction": 0.1938,
+            "grid": "candidates/warped/n22_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4845,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n24",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n24/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_25_p1",
+          "book": "latomus1607",
+          "plate": "25",
+          "band": "1",
+          "image": "n24",
+          "region": "b1",
+          "box": "151 166 1361 296",
+          "angle": "0.0",
+          "pitch": "14.84/15.03",
+          "rows": "9",
+          "cols": "79",
+          "uncertain": "0.191",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_25_p2",
+          "book": "latomus1607",
+          "plate": "25",
+          "band": "2",
+          "image": "n24",
+          "region": "b2",
+          "box": "153 322 1370 627",
+          "angle": "0.0",
+          "pitch": "7.35/7.59",
+          "rows": "40",
+          "cols": "168",
+          "uncertain": "0.171",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_25_p3",
+          "book": "latomus1607",
+          "plate": "25",
+          "band": "3",
+          "image": "n24",
+          "region": "b3",
+          "box": "152 678 1381 1121",
+          "angle": "0.0",
+          "pitch": "7.38/7.44",
+          "rows": "60",
+          "cols": "170",
+          "uncertain": "0.18",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n24_b1",
+            "box": [
+              431,
+              473,
+              3953,
+              3311
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 20,
+            "cols": 169,
+            "pitch_x": 21.07,
+            "pitch_y": 21.07,
+            "threshold": 0.635,
+            "uncertain": 439,
+            "fill": 0.515,
+            "uncertain_fraction": 0.1299,
+            "grid": "candidates/woodcut/n24_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n24_b2",
+            "box": [
+              431,
+              473,
+              3953,
+              3311
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 38,
+            "cols": 171,
+            "pitch_x": 21.07,
+            "pitch_y": 21.07,
+            "threshold": 0.635,
+            "uncertain": 1051,
+            "fill": 0.576,
+            "uncertain_fraction": 0.1617,
+            "grid": "candidates/woodcut/n24_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n24_b3",
+            "box": [
+              431,
+              473,
+              3953,
+              3311
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 8,
+            "cols": 169,
+            "pitch_x": 21.07,
+            "pitch_y": 21.07,
+            "threshold": 0.635,
+            "uncertain": 2,
+            "fill": 0.012,
+            "uncertain_fraction": 0.0015,
+            "grid": "candidates/woodcut/n24_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n24_b4",
+            "box": [
+              431,
+              473,
+              3953,
+              3311
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 9,
+            "cols": 169,
+            "pitch_x": 21.07,
+            "pitch_y": 21.07,
+            "threshold": 0.635,
+            "uncertain": 262,
+            "fill": 0.581,
+            "uncertain_fraction": 0.1723,
+            "grid": "candidates/woodcut/n24_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n24_b5",
+            "box": [
+              431,
+              473,
+              3953,
+              3311
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 4,
+            "cols": 169,
+            "pitch_x": 21.07,
+            "pitch_y": 21.07,
+            "threshold": 0.635,
+            "uncertain": 90,
+            "fill": 0.583,
+            "uncertain_fraction": 0.1331,
+            "grid": "candidates/woodcut/n24_b5.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n24_b6",
+            "box": [
+              431,
+              473,
+              3953,
+              3311
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 13,
+            "cols": 169,
+            "pitch_x": 21.07,
+            "pitch_y": 21.07,
+            "threshold": 0.635,
+            "uncertain": 330,
+            "fill": 0.606,
+            "uncertain_fraction": 0.1502,
+            "grid": "candidates/woodcut/n24_b6.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n24_b7",
+            "box": [
+              431,
+              473,
+              3953,
+              3311
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 4,
+            "cols": 171,
+            "pitch_x": 21.07,
+            "pitch_y": 21.07,
+            "threshold": 0.635,
+            "uncertain": 74,
+            "fill": 0.594,
+            "uncertain_fraction": 0.1082,
+            "grid": "candidates/woodcut/n24_b7.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n24_b8",
+            "box": [
+              431,
+              473,
+              3953,
+              3311
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 18,
+            "cols": 171,
+            "pitch_x": 21.07,
+            "pitch_y": 21.07,
+            "threshold": 0.635,
+            "uncertain": 497,
+            "fill": 0.596,
+            "uncertain_fraction": 0.1615,
+            "grid": "candidates/woodcut/n24_b8.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n24_b9",
+            "box": [
+              431,
+              473,
+              3953,
+              3311
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 4,
+            "cols": 171,
+            "pitch_x": 21.07,
+            "pitch_y": 21.07,
+            "threshold": 0.635,
+            "uncertain": 97,
+            "fill": 0.632,
+            "uncertain_fraction": 0.1418,
+            "grid": "candidates/woodcut/n24_b9.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n24_b10",
+            "box": [
+              431,
+              473,
+              3953,
+              3311
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 4,
+            "cols": 169,
+            "pitch_x": 21.07,
+            "pitch_y": 21.07,
+            "threshold": 0.635,
+            "uncertain": 10,
+            "fill": 0.037,
+            "uncertain_fraction": 0.0148,
+            "grid": "candidates/woodcut/n24_b10.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n24_b1",
+            "box": [
+              431,
+              473,
+              3953,
+              3311
+            ],
+            "angle": 0.0,
+            "rows": 130,
+            "cols": 170,
+            "pitch_x": 21.08,
+            "pitch_y": 21.24,
+            "threshold": 0.631,
+            "uncertain": 2806,
+            "fill": 0.556,
+            "uncertain_fraction": 0.127,
+            "grid": "candidates/warped/n24_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4845,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n26",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n26/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_27_p1",
+          "book": "latomus1607",
+          "plate": "27",
+          "band": "1",
+          "image": "n26",
+          "region": "b1",
+          "box": "156 185 1337 569",
+          "angle": "0.0",
+          "pitch": "11.92/11.92",
+          "rows": "33",
+          "cols": "100",
+          "uncertain": "0.22",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_27_p2",
+          "book": "latomus1607",
+          "plate": "27",
+          "band": "2",
+          "image": "n26",
+          "region": "b2",
+          "box": "150 587 1334 1183",
+          "angle": "0.0",
+          "pitch": "11.07/10.99",
+          "rows": "54",
+          "cols": "107",
+          "uncertain": "0.193",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n26_b1",
+            "box": [
+              427,
+              402,
+              3830,
+              3378
+            ],
+            "angle": 0.7499999999999885,
+            "rows": 33,
+            "cols": 100,
+            "pitch_x": 33.69,
+            "pitch_y": 33.69,
+            "threshold": 0.631,
+            "uncertain": 684,
+            "fill": 0.589,
+            "uncertain_fraction": 0.2073,
+            "grid": "candidates/woodcut/n26_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n26_b2",
+            "box": [
+              427,
+              402,
+              3830,
+              3378
+            ],
+            "angle": 0.7499999999999885,
+            "rows": 44,
+            "cols": 100,
+            "pitch_x": 33.69,
+            "pitch_y": 33.69,
+            "threshold": 0.631,
+            "uncertain": 912,
+            "fill": 0.585,
+            "uncertain_fraction": 0.2073,
+            "grid": "candidates/woodcut/n26_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n26_b1",
+            "box": [
+              427,
+              402,
+              3830,
+              3378
+            ],
+            "angle": 0.0,
+            "rows": 89,
+            "cols": 106,
+            "pitch_x": 31.94,
+            "pitch_y": 33.64,
+            "threshold": 0.631,
+            "uncertain": 1693,
+            "fill": 0.592,
+            "uncertain_fraction": 0.1795,
+            "grid": "candidates/warped/n26_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4845,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n32",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n32/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_33_p1",
+          "book": "latomus1607",
+          "plate": "33",
+          "band": "1",
+          "image": "n32",
+          "region": "b1",
+          "box": "111 241 1346 666",
+          "angle": "0.0",
+          "pitch": "9.1/9.32",
+          "rows": "45",
+          "cols": "134",
+          "uncertain": "0.121",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n32_b1",
+            "box": [
+              316,
+              428,
+              3886,
+              3319
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 11,
+            "cols": 134,
+            "pitch_x": 26.54,
+            "pitch_y": 26.54,
+            "threshold": 0.624,
+            "uncertain": 152,
+            "fill": 0.301,
+            "uncertain_fraction": 0.1031,
+            "grid": "candidates/woodcut/n32_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n32_b2",
+            "box": [
+              316,
+              428,
+              3886,
+              3319
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 30,
+            "cols": 134,
+            "pitch_x": 26.54,
+            "pitch_y": 26.54,
+            "threshold": 0.624,
+            "uncertain": 853,
+            "fill": 0.655,
+            "uncertain_fraction": 0.2122,
+            "grid": "candidates/woodcut/n32_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n32_b3",
+            "box": [
+              316,
+              428,
+              3886,
+              3319
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 4,
+            "cols": 134,
+            "pitch_x": 26.54,
+            "pitch_y": 26.54,
+            "threshold": 0.624,
+            "uncertain": 103,
+            "fill": 0.586,
+            "uncertain_fraction": 0.1922,
+            "grid": "candidates/woodcut/n32_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n32_b4",
+            "box": [
+              316,
+              428,
+              3886,
+              3319
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 9,
+            "cols": 134,
+            "pitch_x": 26.54,
+            "pitch_y": 26.54,
+            "threshold": 0.624,
+            "uncertain": 66,
+            "fill": 0.101,
+            "uncertain_fraction": 0.0547,
+            "grid": "candidates/woodcut/n32_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n32_b5",
+            "box": [
+              316,
+              428,
+              3886,
+              3319
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 35,
+            "cols": 134,
+            "pitch_x": 26.54,
+            "pitch_y": 26.54,
+            "threshold": 0.624,
+            "uncertain": 593,
+            "fill": 0.673,
+            "uncertain_fraction": 0.1264,
+            "grid": "candidates/woodcut/n32_b5.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n32_b6",
+            "box": [
+              316,
+              428,
+              3886,
+              3319
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 7,
+            "cols": 130,
+            "pitch_x": 26.54,
+            "pitch_y": 26.54,
+            "threshold": 0.624,
+            "uncertain": 69,
+            "fill": 0.169,
+            "uncertain_fraction": 0.0758,
+            "grid": "candidates/woodcut/n32_b6.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n32_b1",
+            "box": [
+              316,
+              428,
+              3886,
+              3319
+            ],
+            "angle": 0.0,
+            "rows": 106,
+            "cols": 136,
+            "pitch_x": 26.01,
+            "pitch_y": 26.56,
+            "threshold": 0.612,
+            "uncertain": 1281,
+            "fill": 0.528,
+            "uncertain_fraction": 0.0889,
+            "grid": "candidates/warped/n32_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4812,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n34",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n34/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_35_p1",
+          "book": "latomus1607",
+          "plate": "35",
+          "band": "1",
+          "image": "n34",
+          "region": "b1",
+          "box": "115 148 1334 1159",
+          "angle": "0.0",
+          "pitch": "9.19/9.51",
+          "rows": "35",
+          "cols": "132",
+          "uncertain": "0.148",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_35_p2",
+          "book": "latomus1607",
+          "plate": "35",
+          "band": "2",
+          "image": "n34",
+          "region": "b2",
+          "box": "115 148 1334 1159",
+          "angle": "0.0",
+          "pitch": "9.19/9.51",
+          "rows": "68",
+          "cols": "132",
+          "uncertain": "0.156",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n34_b1",
+            "box": [
+              329,
+              411,
+              3814,
+              3333
+            ],
+            "angle": 0.09999999999999076,
+            "rows": 7,
+            "cols": 130,
+            "pitch_x": 26.26,
+            "pitch_y": 26.26,
+            "threshold": 0.62,
+            "uncertain": 79,
+            "fill": 0.162,
+            "uncertain_fraction": 0.0868,
+            "grid": "candidates/woodcut/n34_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n34_b2",
+            "box": [
+              329,
+              411,
+              3814,
+              3333
+            ],
+            "angle": 0.09999999999999076,
+            "rows": 45,
+            "cols": 132,
+            "pitch_x": 26.26,
+            "pitch_y": 26.26,
+            "threshold": 0.62,
+            "uncertain": 909,
+            "fill": 0.675,
+            "uncertain_fraction": 0.153,
+            "grid": "candidates/woodcut/n34_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n34_b3",
+            "box": [
+              329,
+              411,
+              3814,
+              3333
+            ],
+            "angle": 0.09999999999999076,
+            "rows": 52,
+            "cols": 129,
+            "pitch_x": 26.26,
+            "pitch_y": 26.26,
+            "threshold": 0.62,
+            "uncertain": 1039,
+            "fill": 0.619,
+            "uncertain_fraction": 0.1549,
+            "grid": "candidates/woodcut/n34_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n34_b1",
+            "box": [
+              329,
+              411,
+              3814,
+              3333
+            ],
+            "angle": 0.0,
+            "rows": 107,
+            "cols": 132,
+            "pitch_x": 26.26,
+            "pitch_y": 26.76,
+            "threshold": 0.608,
+            "uncertain": 1826,
+            "fill": 0.598,
+            "uncertain_fraction": 0.1293,
+            "grid": "candidates/warped/n34_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4812,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n36",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n36/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_37",
+          "book": "latomus1607",
+          "plate": "37",
+          "band": "1",
+          "image": "n36",
+          "region": "b1",
+          "box": "114 154 1353 1176",
+          "angle": "0.0",
+          "pitch": "9.23/9.43",
+          "rows": "107",
+          "cols": "133",
+          "uncertain": "0.126",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n36_b1",
+            "box": [
+              327,
+              429,
+              3867,
+              3363
+            ],
+            "angle": -1.0500000000000052,
+            "rows": 7,
+            "cols": 135,
+            "pitch_x": 26.37,
+            "pitch_y": 26.37,
+            "threshold": 0.592,
+            "uncertain": 79,
+            "fill": 0.205,
+            "uncertain_fraction": 0.0836,
+            "grid": "candidates/woodcut/n36_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n36_b2",
+            "box": [
+              327,
+              429,
+              3867,
+              3363
+            ],
+            "angle": -1.0500000000000052,
+            "rows": 60,
+            "cols": 135,
+            "pitch_x": 26.37,
+            "pitch_y": 26.37,
+            "threshold": 0.592,
+            "uncertain": 1067,
+            "fill": 0.607,
+            "uncertain_fraction": 0.1317,
+            "grid": "candidates/woodcut/n36_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n36_b3",
+            "box": [
+              327,
+              429,
+              3867,
+              3363
+            ],
+            "angle": -1.0500000000000052,
+            "rows": 19,
+            "cols": 135,
+            "pitch_x": 26.37,
+            "pitch_y": 26.37,
+            "threshold": 0.592,
+            "uncertain": 202,
+            "fill": 0.597,
+            "uncertain_fraction": 0.0788,
+            "grid": "candidates/woodcut/n36_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n36_b4",
+            "box": [
+              327,
+              429,
+              3867,
+              3363
+            ],
+            "angle": -1.0500000000000052,
+            "rows": 5,
+            "cols": 135,
+            "pitch_x": 26.37,
+            "pitch_y": 26.37,
+            "threshold": 0.592,
+            "uncertain": 112,
+            "fill": 0.55,
+            "uncertain_fraction": 0.1659,
+            "grid": "candidates/woodcut/n36_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n36_b1",
+            "box": [
+              327,
+              429,
+              3867,
+              3363
+            ],
+            "angle": 0.0,
+            "rows": 107,
+            "cols": 135,
+            "pitch_x": 26.35,
+            "pitch_y": 26.92,
+            "threshold": 0.588,
+            "uncertain": 1460,
+            "fill": 0.557,
+            "uncertain_fraction": 0.1011,
+            "grid": "candidates/warped/n36_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4812,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n38",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n38/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_39_p1",
+          "book": "latomus1607",
+          "plate": "39",
+          "band": "1",
+          "image": "n38",
+          "region": "b1",
+          "box": "111 156 1345 1176",
+          "angle": "0.0",
+          "pitch": "9.05/9.4",
+          "rows": "26",
+          "cols": "137",
+          "uncertain": "0.148",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_39_p4",
+          "book": "latomus1607",
+          "plate": "39",
+          "band": "4",
+          "image": "n38",
+          "region": "b4",
+          "box": "111 156 1345 1176",
+          "angle": "0.0",
+          "pitch": "9.05/9.4",
+          "rows": "29",
+          "cols": "135",
+          "uncertain": "0.142",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n38_b1",
+            "box": [
+              317,
+              446,
+              3843,
+              3360
+            ],
+            "angle": -0.4500000000000073,
+            "rows": 24,
+            "cols": 138,
+            "pitch_x": 25.87,
+            "pitch_y": 25.87,
+            "threshold": 0.525,
+            "uncertain": 664,
+            "fill": 0.643,
+            "uncertain_fraction": 0.2005,
+            "grid": "candidates/woodcut/n38_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n38_b2",
+            "box": [
+              317,
+              446,
+              3843,
+              3360
+            ],
+            "angle": -0.4500000000000073,
+            "rows": 10,
+            "cols": 138,
+            "pitch_x": 25.87,
+            "pitch_y": 25.87,
+            "threshold": 0.525,
+            "uncertain": 275,
+            "fill": 0.67,
+            "uncertain_fraction": 0.1993,
+            "grid": "candidates/woodcut/n38_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n38_b3",
+            "box": [
+              317,
+              446,
+              3843,
+              3360
+            ],
+            "angle": -0.4500000000000073,
+            "rows": 11,
+            "cols": 138,
+            "pitch_x": 25.87,
+            "pitch_y": 25.87,
+            "threshold": 0.525,
+            "uncertain": 301,
+            "fill": 0.605,
+            "uncertain_fraction": 0.1983,
+            "grid": "candidates/woodcut/n38_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n38_b4",
+            "box": [
+              317,
+              446,
+              3843,
+              3360
+            ],
+            "angle": -0.4500000000000073,
+            "rows": 12,
+            "cols": 138,
+            "pitch_x": 25.87,
+            "pitch_y": 25.87,
+            "threshold": 0.525,
+            "uncertain": 261,
+            "fill": 0.59,
+            "uncertain_fraction": 0.1576,
+            "grid": "candidates/woodcut/n38_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n38_b5",
+            "box": [
+              317,
+              446,
+              3843,
+              3360
+            ],
+            "angle": -0.4500000000000073,
+            "rows": 13,
+            "cols": 138,
+            "pitch_x": 25.87,
+            "pitch_y": 25.87,
+            "threshold": 0.525,
+            "uncertain": 232,
+            "fill": 0.717,
+            "uncertain_fraction": 0.1293,
+            "grid": "candidates/woodcut/n38_b5.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n38_b6",
+            "box": [
+              317,
+              446,
+              3843,
+              3360
+            ],
+            "angle": -0.4500000000000073,
+            "rows": 9,
+            "cols": 138,
+            "pitch_x": 25.87,
+            "pitch_y": 25.87,
+            "threshold": 0.525,
+            "uncertain": 258,
+            "fill": 0.639,
+            "uncertain_fraction": 0.2077,
+            "grid": "candidates/woodcut/n38_b6.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n38_b7",
+            "box": [
+              317,
+              446,
+              3843,
+              3360
+            ],
+            "angle": -0.4500000000000073,
+            "rows": 18,
+            "cols": 138,
+            "pitch_x": 25.87,
+            "pitch_y": 25.87,
+            "threshold": 0.525,
+            "uncertain": 433,
+            "fill": 0.639,
+            "uncertain_fraction": 0.1743,
+            "grid": "candidates/woodcut/n38_b7.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n38_b1",
+            "box": [
+              317,
+              446,
+              3843,
+              3360
+            ],
+            "angle": 0.0,
+            "rows": 24,
+            "cols": 137,
+            "pitch_x": 25.87,
+            "pitch_y": 26.85,
+            "threshold": 0.541,
+            "uncertain": 346,
+            "fill": 0.495,
+            "uncertain_fraction": 0.1052,
+            "grid": "candidates/warped/n38_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n38_b2",
+            "box": [
+              317,
+              446,
+              3843,
+              3360
+            ],
+            "angle": 0.0,
+            "rows": 10,
+            "cols": 137,
+            "pitch_x": 25.87,
+            "pitch_y": 26.85,
+            "threshold": 0.541,
+            "uncertain": 89,
+            "fill": 0.563,
+            "uncertain_fraction": 0.065,
+            "grid": "candidates/warped/n38_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n38_b3",
+            "box": [
+              317,
+              446,
+              3843,
+              3360
+            ],
+            "angle": 0.0,
+            "rows": 12,
+            "cols": 137,
+            "pitch_x": 25.87,
+            "pitch_y": 26.85,
+            "threshold": 0.541,
+            "uncertain": 122,
+            "fill": 0.57,
+            "uncertain_fraction": 0.0742,
+            "grid": "candidates/warped/n38_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n38_b4",
+            "box": [
+              317,
+              446,
+              3843,
+              3360
+            ],
+            "angle": 0.0,
+            "rows": 25,
+            "cols": 137,
+            "pitch_x": 25.87,
+            "pitch_y": 26.85,
+            "threshold": 0.541,
+            "uncertain": 241,
+            "fill": 0.621,
+            "uncertain_fraction": 0.0704,
+            "grid": "candidates/warped/n38_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n38_b5",
+            "box": [
+              317,
+              446,
+              3843,
+              3360
+            ],
+            "angle": 0.0,
+            "rows": 29,
+            "cols": 137,
+            "pitch_x": 25.87,
+            "pitch_y": 26.85,
+            "threshold": 0.541,
+            "uncertain": 435,
+            "fill": 0.577,
+            "uncertain_fraction": 0.1095,
+            "grid": "candidates/warped/n38_b5.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4812,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n40",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n40/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_41_p2",
+          "book": "latomus1607",
+          "plate": "41",
+          "band": "2",
+          "image": "n40",
+          "region": "b2",
+          "box": "111 183 1337 1181",
+          "angle": "0.0",
+          "pitch": "8.96/9.67",
+          "rows": "46",
+          "cols": "138",
+          "uncertain": "0.126",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n40_b1",
+            "box": [
+              318,
+              522,
+              3821,
+              3378
+            ],
+            "angle": -0.10000000000000853,
+            "rows": 57,
+            "cols": 139,
+            "pitch_x": 25.57,
+            "pitch_y": 25.57,
+            "threshold": 0.537,
+            "uncertain": 1246,
+            "fill": 0.603,
+            "uncertain_fraction": 0.1573,
+            "grid": "candidates/woodcut/n40_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n40_b2",
+            "box": [
+              318,
+              522,
+              3821,
+              3378
+            ],
+            "angle": -0.10000000000000853,
+            "rows": 46,
+            "cols": 133,
+            "pitch_x": 25.57,
+            "pitch_y": 25.57,
+            "threshold": 0.537,
+            "uncertain": 1217,
+            "fill": 0.54,
+            "uncertain_fraction": 0.1989,
+            "grid": "candidates/woodcut/n40_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n40_b1",
+            "box": [
+              318,
+              522,
+              3821,
+              3378
+            ],
+            "angle": 0.0,
+            "rows": 56,
+            "cols": 138,
+            "pitch_x": 25.61,
+            "pitch_y": 27.62,
+            "threshold": 0.565,
+            "uncertain": 593,
+            "fill": 0.522,
+            "uncertain_fraction": 0.0767,
+            "grid": "candidates/warped/n40_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n40_b2",
+            "box": [
+              318,
+              522,
+              3821,
+              3378
+            ],
+            "angle": 0.0,
+            "rows": 44,
+            "cols": 138,
+            "pitch_x": 25.61,
+            "pitch_y": 27.62,
+            "threshold": 0.565,
+            "uncertain": 516,
+            "fill": 0.453,
+            "uncertain_fraction": 0.085,
+            "grid": "candidates/warped/n40_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4812,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n42",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n42/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_43_p2",
+          "book": "latomus1607",
+          "plate": "43",
+          "band": "2",
+          "image": "n42",
+          "region": "b2",
+          "box": "85 145 1330 1179",
+          "angle": "0.0",
+          "pitch": "9.17/9.19",
+          "rows": "47",
+          "cols": "135",
+          "uncertain": "0.144",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n42_b1",
+            "box": [
+              237,
+              404,
+              3805,
+              3366
+            ],
+            "angle": -1.0500000000000052,
+            "rows": 9,
+            "cols": 136,
+            "pitch_x": 26.22,
+            "pitch_y": 26.22,
+            "threshold": 0.58,
+            "uncertain": 103,
+            "fill": 0.424,
+            "uncertain_fraction": 0.0842,
+            "grid": "candidates/woodcut/n42_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n42_b2",
+            "box": [
+              237,
+              404,
+              3805,
+              3366
+            ],
+            "angle": -1.0500000000000052,
+            "rows": 55,
+            "cols": 136,
+            "pitch_x": 26.22,
+            "pitch_y": 26.22,
+            "threshold": 0.58,
+            "uncertain": 865,
+            "fill": 0.633,
+            "uncertain_fraction": 0.1156,
+            "grid": "candidates/woodcut/n42_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n42_b3",
+            "box": [
+              237,
+              404,
+              3805,
+              3366
+            ],
+            "angle": -1.0500000000000052,
+            "rows": 5,
+            "cols": 132,
+            "pitch_x": 26.22,
+            "pitch_y": 26.22,
+            "threshold": 0.58,
+            "uncertain": 37,
+            "fill": 0.203,
+            "uncertain_fraction": 0.0561,
+            "grid": "candidates/woodcut/n42_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n42_b4",
+            "box": [
+              237,
+              404,
+              3805,
+              3366
+            ],
+            "angle": -1.0500000000000052,
+            "rows": 32,
+            "cols": 136,
+            "pitch_x": 26.22,
+            "pitch_y": 26.22,
+            "threshold": 0.58,
+            "uncertain": 693,
+            "fill": 0.589,
+            "uncertain_fraction": 0.1592,
+            "grid": "candidates/woodcut/n42_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n42_b1",
+            "box": [
+              237,
+              404,
+              3805,
+              3366
+            ],
+            "angle": 0.0,
+            "rows": 8,
+            "cols": 136,
+            "pitch_x": 26.21,
+            "pitch_y": 26.25,
+            "threshold": 0.588,
+            "uncertain": 98,
+            "fill": 0.389,
+            "uncertain_fraction": 0.0901,
+            "grid": "candidates/warped/n42_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n42_b2",
+            "box": [
+              237,
+              404,
+              3805,
+              3366
+            ],
+            "angle": 0.0,
+            "rows": 56,
+            "cols": 136,
+            "pitch_x": 26.21,
+            "pitch_y": 26.25,
+            "threshold": 0.588,
+            "uncertain": 330,
+            "fill": 0.601,
+            "uncertain_fraction": 0.0433,
+            "grid": "candidates/warped/n42_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n42_b3",
+            "box": [
+              237,
+              404,
+              3805,
+              3366
+            ],
+            "angle": 0.0,
+            "rows": 47,
+            "cols": 136,
+            "pitch_x": 26.21,
+            "pitch_y": 26.25,
+            "threshold": 0.588,
+            "uncertain": 781,
+            "fill": 0.51,
+            "uncertain_fraction": 0.1222,
+            "grid": "candidates/warped/n42_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4812,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n78",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n78/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_79",
+          "book": "latomus1607",
+          "plate": "79",
+          "band": "1",
+          "image": "n78",
+          "region": "b1",
+          "box": "204 182 1268 1192",
+          "angle": "0.0",
+          "pitch": "15.91/19.05",
+          "rows": "24",
+          "cols": "68",
+          "uncertain": "0.372",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n78_b1",
+            "box": [
+              365,
+              513,
+              3802,
+              3405
+            ],
+            "angle": 0.24999999999999023,
+            "rows": 14,
+            "cols": 71,
+            "pitch_x": 47.71,
+            "pitch_y": 47.71,
+            "threshold": 0.569,
+            "uncertain": 287,
+            "fill": 0.589,
+            "uncertain_fraction": 0.2887,
+            "grid": "candidates/woodcut/n78_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n78_b2",
+            "box": [
+              365,
+              513,
+              3802,
+              3405
+            ],
+            "angle": 0.24999999999999023,
+            "rows": 7,
+            "cols": 69,
+            "pitch_x": 47.71,
+            "pitch_y": 47.71,
+            "threshold": 0.569,
+            "uncertain": 170,
+            "fill": 0.536,
+            "uncertain_fraction": 0.352,
+            "grid": "candidates/woodcut/n78_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n78_b3",
+            "box": [
+              365,
+              513,
+              3802,
+              3405
+            ],
+            "angle": 0.24999999999999023,
+            "rows": 7,
+            "cols": 69,
+            "pitch_x": 47.71,
+            "pitch_y": 47.71,
+            "threshold": 0.569,
+            "uncertain": 145,
+            "fill": 0.584,
+            "uncertain_fraction": 0.3002,
+            "grid": "candidates/woodcut/n78_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n78_b4",
+            "box": [
+              365,
+              513,
+              3802,
+              3405
+            ],
+            "angle": 0.24999999999999023,
+            "rows": 27,
+            "cols": 69,
+            "pitch_x": 47.71,
+            "pitch_y": 47.71,
+            "threshold": 0.569,
+            "uncertain": 575,
+            "fill": 0.561,
+            "uncertain_fraction": 0.3086,
+            "grid": "candidates/woodcut/n78_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n78_b1",
+            "box": [
+              365,
+              513,
+              3802,
+              3405
+            ],
+            "angle": 0.0,
+            "rows": 32,
+            "cols": 72,
+            "pitch_x": 47.12,
+            "pitch_y": 47.8,
+            "threshold": 0.58,
+            "uncertain": 728,
+            "fill": 0.606,
+            "uncertain_fraction": 0.316,
+            "grid": "candidates/warped/n78_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n78_b2",
+            "box": [
+              365,
+              513,
+              3802,
+              3405
+            ],
+            "angle": 0.0,
+            "rows": 29,
+            "cols": 74,
+            "pitch_x": 47.12,
+            "pitch_y": 47.8,
+            "threshold": 0.58,
+            "uncertain": 610,
+            "fill": 0.586,
+            "uncertain_fraction": 0.2842,
+            "grid": "candidates/warped/n78_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4774,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n90",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n90/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_91",
+          "book": "latomus1607",
+          "plate": "91",
+          "band": "1",
+          "image": "n90",
+          "region": "b1",
+          "box": "195 221 1272 1183",
+          "angle": "0.0",
+          "pitch": "30.47/42.91",
+          "rows": "22",
+          "cols": "36",
+          "uncertain": "0.385",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n90_b1",
+            "box": [
+              299,
+              458,
+              3862,
+              3379
+            ],
+            "angle": -0.15000000000000835,
+            "rows": 60,
+            "cols": 73,
+            "pitch_x": 47.31,
+            "pitch_y": 47.31,
+            "threshold": 0.612,
+            "uncertain": 887,
+            "fill": 0.558,
+            "uncertain_fraction": 0.2025,
+            "grid": "candidates/woodcut/n90_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n90_b1",
+            "box": [
+              299,
+              458,
+              3862,
+              3379
+            ],
+            "angle": 0.0,
+            "rows": 59,
+            "cols": 73,
+            "pitch_x": 47.16,
+            "pitch_y": 49.93,
+            "threshold": 0.6,
+            "uncertain": 792,
+            "fill": 0.559,
+            "uncertain_fraction": 0.1839,
+            "grid": "candidates/warped/n90_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4774,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n92",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n92/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_93_p1",
+          "book": "latomus1607",
+          "plate": "93",
+          "band": "1",
+          "image": "n92",
+          "region": "b1",
+          "box": "156 174 1261 1217",
+          "angle": "0.0",
+          "pitch": "16.52/13.69",
+          "rows": "49",
+          "cols": "68",
+          "uncertain": "0.227",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_93_p2",
+          "book": "latomus1607",
+          "plate": "93",
+          "band": "2",
+          "image": "n92",
+          "region": "b2",
+          "box": "156 174 1261 1217",
+          "angle": "0.0",
+          "pitch": "16.52/13.69",
+          "rows": "19",
+          "cols": "68",
+          "uncertain": "0.149",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n92_b1",
+            "box": [
+              258,
+              494,
+              3831,
+              3478
+            ],
+            "angle": 0.6999999999999886,
+            "rows": 149,
+            "cols": 187,
+            "pitch_x": 19.2,
+            "pitch_y": 19.2,
+            "threshold": 0.6,
+            "uncertain": 3214,
+            "fill": 0.653,
+            "uncertain_fraction": 0.1154,
+            "grid": "candidates/woodcut/n92_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n92_b1",
+            "box": [
+              258,
+              494,
+              3831,
+              3478
+            ],
+            "angle": 0.0,
+            "rows": 152,
+            "cols": 186,
+            "pitch_x": 19.21,
+            "pitch_y": 19.18,
+            "threshold": 0.596,
+            "uncertain": 3386,
+            "fill": 0.647,
+            "uncertain_fraction": 0.1198,
+            "grid": "candidates/warped/n92_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4774,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n94",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n94/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_95",
+          "book": "latomus1607",
+          "plate": "95",
+          "band": "1",
+          "image": "n94",
+          "region": "b1",
+          "box": "229 423 1297 1206",
+          "angle": "0.0",
+          "pitch": "15.12/13.55",
+          "rows": "52",
+          "cols": "71",
+          "uncertain": "0.18",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n94_b1",
+            "box": [
+              652,
+              1211,
+              3709,
+              3324
+            ],
+            "angle": -0.7000000000000064,
+            "rows": 63,
+            "cols": 95,
+            "pitch_x": 32.17,
+            "pitch_y": 32.17,
+            "threshold": 0.541,
+            "uncertain": 853,
+            "fill": 0.658,
+            "uncertain_fraction": 0.1425,
+            "grid": "candidates/woodcut/n94_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n94_b1",
+            "box": [
+              652,
+              1211,
+              3709,
+              3324
+            ],
+            "angle": 0.0,
+            "rows": 68,
+            "cols": 122,
+            "pitch_x": 25.1,
+            "pitch_y": 31.03,
+            "threshold": 0.545,
+            "uncertain": 1054,
+            "fill": 0.675,
+            "uncertain_fraction": 0.127,
+            "grid": "candidates/warped/n94_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4774,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n96",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n96/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_97_p1",
+          "book": "latomus1607",
+          "plate": "97",
+          "band": "1",
+          "image": "n96",
+          "region": "b1",
+          "box": "199 173 1269 437",
+          "angle": "0.0",
+          "pitch": "20.55/24.1",
+          "rows": "11",
+          "cols": "52",
+          "uncertain": "0.22",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_97_p2",
+          "book": "latomus1607",
+          "plate": "97",
+          "band": "2",
+          "image": "n96",
+          "region": "b2",
+          "box": "190 449 1265 1215",
+          "angle": "0.0",
+          "pitch": "20.42/17.58",
+          "rows": "44",
+          "cols": "53",
+          "uncertain": "0.241",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n96_b1",
+            "box": [
+              353,
+              493,
+              3862,
+              3478
+            ],
+            "angle": 1.0499999999999874,
+            "rows": 79,
+            "cols": 98,
+            "pitch_x": 35.72,
+            "pitch_y": 35.72,
+            "threshold": 0.596,
+            "uncertain": 1337,
+            "fill": 0.542,
+            "uncertain_fraction": 0.1727,
+            "grid": "candidates/woodcut/n96_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n96_b1",
+            "box": [
+              353,
+              493,
+              3862,
+              3478
+            ],
+            "angle": 0.0,
+            "rows": 88,
+            "cols": 138,
+            "pitch_x": 25.3,
+            "pitch_y": 34.23,
+            "threshold": 0.608,
+            "uncertain": 1500,
+            "fill": 0.575,
+            "uncertain_fraction": 0.1235,
+            "grid": "candidates/warped/n96_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4774,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n98",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n98/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_99",
+          "book": "latomus1607",
+          "plate": "99",
+          "band": "1",
+          "image": "n98",
+          "region": "b1",
+          "box": "158 164 1230 1203",
+          "angle": "0.0",
+          "pitch": "31.87/26.09",
+          "rows": "39",
+          "cols": "34",
+          "uncertain": "0.284",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n98_b1",
+            "box": [
+              288,
+              464,
+              3754,
+              3435
+            ],
+            "angle": -0.20000000000000817,
+            "rows": 52,
+            "cols": 62,
+            "pitch_x": 54.94,
+            "pitch_y": 54.94,
+            "threshold": 0.58,
+            "uncertain": 685,
+            "fill": 0.588,
+            "uncertain_fraction": 0.2125,
+            "grid": "candidates/woodcut/n98_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n98_b1",
+            "box": [
+              288,
+              464,
+              3754,
+              3435
+            ],
+            "angle": 0.0,
+            "rows": 51,
+            "cols": 57,
+            "pitch_x": 59.59,
+            "pitch_y": 58.61,
+            "threshold": 0.569,
+            "uncertain": 680,
+            "fill": 0.602,
+            "uncertain_fraction": 0.2339,
+            "grid": "candidates/warped/n98_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4774,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n100",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n100/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_101_p1",
+          "book": "latomus1607",
+          "plate": "101",
+          "band": "1",
+          "image": "n100",
+          "region": "b1",
+          "box": "103 164 1330 1193",
+          "angle": "0.0",
+          "pitch": "18.32/13.05",
+          "rows": "11",
+          "cols": "68",
+          "uncertain": "0.322",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_101_p2",
+          "book": "latomus1607",
+          "plate": "101",
+          "band": "2",
+          "image": "n100",
+          "region": "b2",
+          "box": "103 164 1330 1193",
+          "angle": "0.0",
+          "pitch": "18.32/13.05",
+          "rows": "11",
+          "cols": "68",
+          "uncertain": "0.311",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_101_p3",
+          "book": "latomus1607",
+          "plate": "101",
+          "band": "3",
+          "image": "n100",
+          "region": "b3",
+          "box": "103 164 1330 1193",
+          "angle": "0.0",
+          "pitch": "18.32/13.05",
+          "rows": "15",
+          "cols": "68",
+          "uncertain": "0.3",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_101_p4",
+          "book": "latomus1607",
+          "plate": "101",
+          "band": "4",
+          "image": "n100",
+          "region": "b4",
+          "box": "103 164 1330 1193",
+          "angle": "0.0",
+          "pitch": "18.32/13.05",
+          "rows": "20",
+          "cols": "66",
+          "uncertain": "0.37",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n100_b1",
+            "box": [
+              295,
+              468,
+              3803,
+              3408
+            ],
+            "angle": 0.3999999999999897,
+            "rows": 12,
+            "cols": 112,
+            "pitch_x": 31.22,
+            "pitch_y": 31.22,
+            "threshold": 0.506,
+            "uncertain": 415,
+            "fill": 0.574,
+            "uncertain_fraction": 0.3088,
+            "grid": "candidates/woodcut/n100_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n100_b2",
+            "box": [
+              295,
+              468,
+              3803,
+              3408
+            ],
+            "angle": 0.3999999999999897,
+            "rows": 4,
+            "cols": 110,
+            "pitch_x": 31.22,
+            "pitch_y": 31.22,
+            "threshold": 0.506,
+            "uncertain": 264,
+            "fill": 0.732,
+            "uncertain_fraction": 0.6,
+            "grid": "candidates/woodcut/n100_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n100_b3",
+            "box": [
+              295,
+              468,
+              3803,
+              3408
+            ],
+            "angle": 0.3999999999999897,
+            "rows": 12,
+            "cols": 110,
+            "pitch_x": 31.22,
+            "pitch_y": 31.22,
+            "threshold": 0.506,
+            "uncertain": 382,
+            "fill": 0.609,
+            "uncertain_fraction": 0.2894,
+            "grid": "candidates/woodcut/n100_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n100_b4",
+            "box": [
+              295,
+              468,
+              3803,
+              3408
+            ],
+            "angle": 0.3999999999999897,
+            "rows": 24,
+            "cols": 110,
+            "pitch_x": 31.22,
+            "pitch_y": 31.22,
+            "threshold": 0.506,
+            "uncertain": 797,
+            "fill": 0.612,
+            "uncertain_fraction": 0.3019,
+            "grid": "candidates/woodcut/n100_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n100_b5",
+            "box": [
+              295,
+              468,
+              3803,
+              3408
+            ],
+            "angle": 0.3999999999999897,
+            "rows": 21,
+            "cols": 108,
+            "pitch_x": 31.22,
+            "pitch_y": 31.22,
+            "threshold": 0.506,
+            "uncertain": 615,
+            "fill": 0.607,
+            "uncertain_fraction": 0.2712,
+            "grid": "candidates/woodcut/n100_b5.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n100_b1",
+            "box": [
+              295,
+              468,
+              3803,
+              3408
+            ],
+            "angle": 0.0,
+            "rows": 13,
+            "cols": 136,
+            "pitch_x": 25.91,
+            "pitch_y": 31.31,
+            "threshold": 0.51,
+            "uncertain": 421,
+            "fill": 0.632,
+            "uncertain_fraction": 0.2381,
+            "grid": "candidates/warped/n100_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n100_b2",
+            "box": [
+              295,
+              468,
+              3803,
+              3408
+            ],
+            "angle": 0.0,
+            "rows": 18,
+            "cols": 136,
+            "pitch_x": 25.91,
+            "pitch_y": 31.31,
+            "threshold": 0.51,
+            "uncertain": 679,
+            "fill": 0.719,
+            "uncertain_fraction": 0.2774,
+            "grid": "candidates/warped/n100_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n100_b3",
+            "box": [
+              295,
+              468,
+              3803,
+              3408
+            ],
+            "angle": 0.0,
+            "rows": 24,
+            "cols": 136,
+            "pitch_x": 25.91,
+            "pitch_y": 31.31,
+            "threshold": 0.51,
+            "uncertain": 837,
+            "fill": 0.656,
+            "uncertain_fraction": 0.2564,
+            "grid": "candidates/warped/n100_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n100_b4",
+            "box": [
+              295,
+              468,
+              3803,
+              3408
+            ],
+            "angle": 0.0,
+            "rows": 22,
+            "cols": 136,
+            "pitch_x": 25.91,
+            "pitch_y": 31.31,
+            "threshold": 0.51,
+            "uncertain": 695,
+            "fill": 0.634,
+            "uncertain_fraction": 0.2323,
+            "grid": "candidates/warped/n100_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4774,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n102",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n102/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_103",
+          "book": "latomus1607",
+          "plate": "103",
+          "band": "1",
+          "image": "n102",
+          "region": "b1",
+          "box": "203 182 1262 1216",
+          "angle": "0.0",
+          "pitch": "30.94/36.03",
+          "rows": "28",
+          "cols": "35",
+          "uncertain": "0.284",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n102_b1",
+            "box": [
+              327,
+              519,
+              3889,
+              3475
+            ],
+            "angle": -0.20000000000000817,
+            "rows": 117,
+            "cols": 142,
+            "pitch_x": 24.91,
+            "pitch_y": 24.91,
+            "threshold": 0.588,
+            "uncertain": 2090,
+            "fill": 0.62,
+            "uncertain_fraction": 0.1258,
+            "grid": "candidates/woodcut/n102_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n102_b1",
+            "box": [
+              327,
+              519,
+              3889,
+              3475
+            ],
+            "angle": 0.0,
+            "rows": 100,
+            "cols": 123,
+            "pitch_x": 28.63,
+            "pitch_y": 29.82,
+            "threshold": 0.588,
+            "uncertain": 1646,
+            "fill": 0.613,
+            "uncertain_fraction": 0.1338,
+            "grid": "candidates/warped/n102_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4774,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n104",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n104/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_105_p1",
+          "book": "latomus1607",
+          "plate": "105",
+          "band": "1",
+          "image": "n104",
+          "region": "b1",
+          "box": "110 172 1339 1194",
+          "angle": "0.0",
+          "pitch": "12.42/16.29",
+          "rows": "30",
+          "cols": "99",
+          "uncertain": "0.23",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_105_p2",
+          "book": "latomus1607",
+          "plate": "105",
+          "band": "2",
+          "image": "n104",
+          "region": "b2",
+          "box": "110 172 1339 1194",
+          "angle": "0.0",
+          "pitch": "12.42/16.29",
+          "rows": "32",
+          "cols": "99",
+          "uncertain": "0.235",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n104_b1",
+            "box": [
+              313,
+              491,
+              3824,
+              3411
+            ],
+            "angle": -0.4500000000000073,
+            "rows": 36,
+            "cols": 98,
+            "pitch_x": 36.24,
+            "pitch_y": 36.24,
+            "threshold": 0.494,
+            "uncertain": 968,
+            "fill": 0.683,
+            "uncertain_fraction": 0.2744,
+            "grid": "candidates/woodcut/n104_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n104_b2",
+            "box": [
+              313,
+              491,
+              3824,
+              3411
+            ],
+            "angle": -0.4500000000000073,
+            "rows": 17,
+            "cols": 98,
+            "pitch_x": 36.24,
+            "pitch_y": 36.24,
+            "threshold": 0.494,
+            "uncertain": 390,
+            "fill": 0.697,
+            "uncertain_fraction": 0.2341,
+            "grid": "candidates/woodcut/n104_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n104_b3",
+            "box": [
+              313,
+              491,
+              3824,
+              3411
+            ],
+            "angle": -0.4500000000000073,
+            "rows": 20,
+            "cols": 98,
+            "pitch_x": 36.24,
+            "pitch_y": 36.24,
+            "threshold": 0.494,
+            "uncertain": 478,
+            "fill": 0.717,
+            "uncertain_fraction": 0.2439,
+            "grid": "candidates/woodcut/n104_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n104_b1",
+            "box": [
+              313,
+              491,
+              3824,
+              3411
+            ],
+            "angle": 0.0,
+            "rows": 19,
+            "cols": 84,
+            "pitch_x": 41.8,
+            "pitch_y": 42.68,
+            "threshold": 0.471,
+            "uncertain": 381,
+            "fill": 0.58,
+            "uncertain_fraction": 0.2387,
+            "grid": "candidates/warped/n104_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n104_b2",
+            "box": [
+              313,
+              491,
+              3824,
+              3411
+            ],
+            "angle": 0.0,
+            "rows": 49,
+            "cols": 84,
+            "pitch_x": 41.8,
+            "pitch_y": 42.68,
+            "threshold": 0.471,
+            "uncertain": 1108,
+            "fill": 0.622,
+            "uncertain_fraction": 0.2692,
+            "grid": "candidates/warped/n104_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4774,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n106",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n106/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_107_p1",
+          "book": "latomus1607",
+          "plate": "107",
+          "band": "1",
+          "image": "n106",
+          "region": "b1",
+          "box": "210 179 1257 1217",
+          "angle": "0.0",
+          "pitch": "38.47/35.19",
+          "rows": "12",
+          "cols": "27",
+          "uncertain": "0.475",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_107_p2",
+          "book": "latomus1607",
+          "plate": "107",
+          "band": "2",
+          "image": "n106",
+          "region": "b2",
+          "box": "210 179 1257 1217",
+          "angle": "0.0",
+          "pitch": "38.47/35.19",
+          "rows": "16",
+          "cols": "27",
+          "uncertain": "0.322",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n106_b1",
+            "box": [
+              293,
+              512,
+              3841,
+              3477
+            ],
+            "angle": -0.20000000000000817,
+            "rows": 96,
+            "cols": 117,
+            "pitch_x": 30.38,
+            "pitch_y": 30.38,
+            "threshold": 0.592,
+            "uncertain": 1741,
+            "fill": 0.603,
+            "uncertain_fraction": 0.155,
+            "grid": "candidates/woodcut/n106_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n106_b1",
+            "box": [
+              293,
+              512,
+              3841,
+              3477
+            ],
+            "angle": 0.0,
+            "rows": 122,
+            "cols": 133,
+            "pitch_x": 26.57,
+            "pitch_y": 24.03,
+            "threshold": 0.584,
+            "uncertain": 2366,
+            "fill": 0.601,
+            "uncertain_fraction": 0.1458,
+            "grid": "candidates/warped/n106_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4774,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n108",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n108/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_109",
+          "book": "latomus1607",
+          "plate": "109",
+          "band": "1",
+          "image": "n108",
+          "region": "b1",
+          "box": "147 201 1347 1189",
+          "angle": "0.0",
+          "pitch": "19.09/23.73",
+          "rows": "41",
+          "cols": "63",
+          "uncertain": "0.274",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n108_b1",
+            "box": [
+              420,
+              575,
+              3849,
+              3396
+            ],
+            "angle": 0.6499999999999888,
+            "rows": 46,
+            "cols": 138,
+            "pitch_x": 24.88,
+            "pitch_y": 24.88,
+            "threshold": 0.537,
+            "uncertain": 992,
+            "fill": 0.636,
+            "uncertain_fraction": 0.1563,
+            "grid": "candidates/woodcut/n108_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n108_b2",
+            "box": [
+              420,
+              575,
+              3849,
+              3396
+            ],
+            "angle": 0.6499999999999888,
+            "rows": 18,
+            "cols": 137,
+            "pitch_x": 24.88,
+            "pitch_y": 24.88,
+            "threshold": 0.537,
+            "uncertain": 350,
+            "fill": 0.714,
+            "uncertain_fraction": 0.1419,
+            "grid": "candidates/woodcut/n108_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n108_b3",
+            "box": [
+              420,
+              575,
+              3849,
+              3396
+            ],
+            "angle": 0.6499999999999888,
+            "rows": 44,
+            "cols": 136,
+            "pitch_x": 24.88,
+            "pitch_y": 24.88,
+            "threshold": 0.537,
+            "uncertain": 943,
+            "fill": 0.684,
+            "uncertain_fraction": 0.1576,
+            "grid": "candidates/woodcut/n108_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n108_b1",
+            "box": [
+              420,
+              575,
+              3849,
+              3396
+            ],
+            "angle": 0.0,
+            "rows": 89,
+            "cols": 196,
+            "pitch_x": 17.58,
+            "pitch_y": 18.22,
+            "threshold": 0.553,
+            "uncertain": 1951,
+            "fill": 0.67,
+            "uncertain_fraction": 0.1118,
+            "grid": "candidates/warped/n108_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n108_b2",
+            "box": [
+              420,
+              575,
+              3849,
+              3396
+            ],
+            "angle": 0.0,
+            "rows": 25,
+            "cols": 194,
+            "pitch_x": 17.58,
+            "pitch_y": 18.22,
+            "threshold": 0.553,
+            "uncertain": 621,
+            "fill": 0.72,
+            "uncertain_fraction": 0.128,
+            "grid": "candidates/warped/n108_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n108_b3",
+            "box": [
+              420,
+              575,
+              3849,
+              3396
+            ],
+            "angle": 0.0,
+            "rows": 33,
+            "cols": 195,
+            "pitch_x": 17.58,
+            "pitch_y": 18.22,
+            "threshold": 0.553,
+            "uncertain": 684,
+            "fill": 0.716,
+            "uncertain_fraction": 0.1063,
+            "grid": "candidates/warped/n108_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4774,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n110",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n110/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_111",
+          "book": "latomus1607",
+          "plate": "111",
+          "band": "1",
+          "image": "n110",
+          "region": "b1",
+          "box": "1112 470 1450 1085",
+          "angle": "0.0",
+          "pitch": "30.44/31.24",
+          "rows": "20",
+          "cols": "11",
+          "uncertain": "0.141",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n110_b1",
+            "box": [
+              409,
+              464,
+              4071,
+              3462
+            ],
+            "angle": 0.7499999999999885,
+            "rows": 7,
+            "cols": 214,
+            "pitch_x": 16.99,
+            "pitch_y": 16.99,
+            "threshold": 0.647,
+            "uncertain": 23,
+            "fill": 0.065,
+            "uncertain_fraction": 0.0154,
+            "grid": "candidates/woodcut/n110_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n110_b2",
+            "box": [
+              409,
+              464,
+              4071,
+              3462
+            ],
+            "angle": 0.7499999999999885,
+            "rows": 65,
+            "cols": 214,
+            "pitch_x": 16.99,
+            "pitch_y": 16.99,
+            "threshold": 0.647,
+            "uncertain": 1057,
+            "fill": 0.365,
+            "uncertain_fraction": 0.076,
+            "grid": "candidates/woodcut/n110_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n110_b3",
+            "box": [
+              409,
+              464,
+              4071,
+              3462
+            ],
+            "angle": 0.7499999999999885,
+            "rows": 26,
+            "cols": 210,
+            "pitch_x": 16.99,
+            "pitch_y": 16.99,
+            "threshold": 0.647,
+            "uncertain": 438,
+            "fill": 0.347,
+            "uncertain_fraction": 0.0802,
+            "grid": "candidates/woodcut/n110_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n110_b4",
+            "box": [
+              409,
+              464,
+              4071,
+              3462
+            ],
+            "angle": 0.7499999999999885,
+            "rows": 74,
+            "cols": 214,
+            "pitch_x": 16.99,
+            "pitch_y": 16.99,
+            "threshold": 0.647,
+            "uncertain": 1256,
+            "fill": 0.344,
+            "uncertain_fraction": 0.0793,
+            "grid": "candidates/woodcut/n110_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n110_b1",
+            "box": [
+              409,
+              464,
+              4071,
+              3462
+            ],
+            "angle": 0.0,
+            "rows": 180,
+            "cols": 294,
+            "pitch_x": 12.44,
+            "pitch_y": 16.6,
+            "threshold": 0.639,
+            "uncertain": 2926,
+            "fill": 0.345,
+            "uncertain_fraction": 0.0553,
+            "grid": "candidates/warped/n110_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4735,
+        3893
+      ]
+    },
+    {
+      "book": "latomus1607",
+      "image": "n112",
+      "source": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb/page/n112/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1607_113_p1",
+          "book": "latomus1607",
+          "plate": "113",
+          "band": "1",
+          "image": "n112",
+          "region": "b1",
+          "box": "100 214 1327 1198",
+          "angle": "0.0",
+          "pitch": "14.57/15.28",
+          "rows": "9",
+          "cols": "84",
+          "uncertain": "0.177",
+          "status": "redo"
+        },
+        {
+          "name": "latomus1607_113_p2",
+          "book": "latomus1607",
+          "plate": "113",
+          "band": "2",
+          "image": "n112",
+          "region": "b2",
+          "box": "100 214 1327 1198",
+          "angle": "0.0",
+          "pitch": "14.57/15.28",
+          "rows": "53",
+          "cols": "84",
+          "uncertain": "0.243",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n112_b1",
+            "box": [
+              286,
+              612,
+              3795,
+              3441
+            ],
+            "angle": -0.40000000000000746,
+            "rows": 21,
+            "cols": 206,
+            "pitch_x": 17.06,
+            "pitch_y": 17.06,
+            "threshold": 0.565,
+            "uncertain": 348,
+            "fill": 0.729,
+            "uncertain_fraction": 0.0804,
+            "grid": "candidates/woodcut/n112_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n112_b2",
+            "box": [
+              286,
+              612,
+              3795,
+              3441
+            ],
+            "angle": -0.40000000000000746,
+            "rows": 40,
+            "cols": 206,
+            "pitch_x": 17.06,
+            "pitch_y": 17.06,
+            "threshold": 0.565,
+            "uncertain": 801,
+            "fill": 0.703,
+            "uncertain_fraction": 0.0972,
+            "grid": "candidates/woodcut/n112_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n112_b3",
+            "box": [
+              286,
+              612,
+              3795,
+              3441
+            ],
+            "angle": -0.40000000000000746,
+            "rows": 46,
+            "cols": 206,
+            "pitch_x": 17.06,
+            "pitch_y": 17.06,
+            "threshold": 0.565,
+            "uncertain": 1076,
+            "fill": 0.709,
+            "uncertain_fraction": 0.1136,
+            "grid": "candidates/woodcut/n112_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n112_b4",
+            "box": [
+              286,
+              612,
+              3795,
+              3441
+            ],
+            "angle": -0.40000000000000746,
+            "rows": 42,
+            "cols": 203,
+            "pitch_x": 17.06,
+            "pitch_y": 17.06,
+            "threshold": 0.565,
+            "uncertain": 909,
+            "fill": 0.751,
+            "uncertain_fraction": 0.1066,
+            "grid": "candidates/woodcut/n112_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n112_b1",
+            "box": [
+              286,
+              612,
+              3795,
+              3441
+            ],
+            "angle": 0.0,
+            "rows": 26,
+            "cols": 250,
+            "pitch_x": 14.06,
+            "pitch_y": 13.51,
+            "threshold": 0.573,
+            "uncertain": 348,
+            "fill": 0.725,
+            "uncertain_fraction": 0.0535,
+            "grid": "candidates/warped/n112_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n112_b2",
+            "box": [
+              286,
+              612,
+              3795,
+              3441
+            ],
+            "angle": 0.0,
+            "rows": 111,
+            "cols": 250,
+            "pitch_x": 14.06,
+            "pitch_y": 13.51,
+            "threshold": 0.573,
+            "uncertain": 2558,
+            "fill": 0.712,
+            "uncertain_fraction": 0.0922,
+            "grid": "candidates/warped/n112_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n112_b3",
+            "box": [
+              286,
+              612,
+              3795,
+              3441
+            ],
+            "angle": 0.0,
+            "rows": 60,
+            "cols": 250,
+            "pitch_x": 14.06,
+            "pitch_y": 13.51,
+            "threshold": 0.573,
+            "uncertain": 1150,
+            "fill": 0.73,
+            "uncertain_fraction": 0.0767,
+            "grid": "candidates/warped/n112_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        4735,
+        3893
+      ]
+    }
+  ]
+}
