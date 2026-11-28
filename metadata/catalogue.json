@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-latomus1607",
+  "source_url": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb",
+  "object": {
+    "title": "Schön newes Modelbuch von hundert und achtzig schönen künstlichen und gerechten Modeln",
+    "creator": "",
+    "date": "1607",
+    "holder": "Koninklijke Bibliotheek",
+    "accession": ""
+  },
+  "overview": {
+    "catalogue_note": "Counted white-line plates n4 to n88 read at the transfer scale (cells about 9 px), so about half the bands are redo. Plates n90 to n112 are reticella lace (not read). Bands carry printed point counts (Mit xxxv Zengen)."
+  },
+  "dataset_catalogue": {
+    "code": "latomus1607",
+    "title": "Schön newes Modelbuch von hundert und achtzig schönen künstlichen und gerechten Modeln",
+    "author": "",
+    "publisher": "Sigmund Latomus",
+    "place": "Frankfurt am Main",
+    "country": "Germany",
+    "year": "1607",
+    "year_note": "survey lists the 180-model book as 1605; this KB copy is dated 1607",
+    "kind": "printed pattern book (woodcut)",
+    "holder": "Koninklijke Bibliotheek",
+    "holder_place": "The Hague",
+    "accession": "",
+    "record_url": "https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb",
+    "rights": "Public domain work (1607); KB scan, no licence stated on the archive.org copy",
+    "rights_source": "archive.org item metadata; only extracted grids are published",
+    "images": "121",
+    "chart_plates": "",
+    "notes": "Counted white-line plates n4 to n88 read at the transfer scale (cells about 9 px), so about half the bands are redo. Plates n90 to n112 are reticella lace (not read). Bands carry printed point counts (Mit xxxv Zengen).",
+    "lat": "50.1109",
+    "lon": "8.6821",
+    "status": "partly digitised (47 charts)",
+    "first_edition": "1605",
+    "copied_from": "",
+    "copied_note": ""
+  },
+  "references": [],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "section_status": {
+    "references": "not_available_in_consulted_records",
+    "provenance": "not_available_in_consulted_records",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "not_available_in_consulted_records"
+  },
+  "linked_records": [
+    {
+      "url": "https://archive.org/metadata/latomus-1607-schon-newes-modelbuch-kb",
+      "role": "Internet Archive catalogue metadata"
+    }
+  ]
+}
