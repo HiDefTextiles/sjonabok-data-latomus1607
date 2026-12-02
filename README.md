@@ -2,11 +2,11 @@
 
 First draft with 47 existing stitch grids from Sjónabók’s reading of the Koninklijke Bibliotheek copy. The chart ledger includes 52 candidate readings marked `redo`.
 
-- [TXT gallery](https://hideftextiles.github.io/sjonabok-data-latomus1607/)
+- [TXT gallery](https://sjonabok.github.io/sjonabok-data-latomus1607/)
 - [Source catalogue and references](metadata/README.md)
 - [Koninklijke Bibliotheek scan at Internet Archive](https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb)
-- [Higher-resolution reread backlog](https://github.com/HiDefTextiles/Sjonabok/issues/118)
+- [Higher-resolution reread backlog](https://github.com/sjonabok/Sjonabok/issues/118)
 
-The Sjónabók project read the Internet Archive scan with its woodcut reader. The existing grid files and chart review records come from [Sjónabók revision b4368ee4e7b0](https://github.com/HiDefTextiles/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720). `books/images.csv` records source page links and `books/charts.csv` records plate, region, reader measurements and review status. The historical designs are public domain. This dataset links to the Koninklijke Bibliotheek scans, whose redistribution terms are unverified.
+The Sjónabók project read the Internet Archive scan with its woodcut reader. The existing grid files and chart review records come from [Sjónabók revision b4368ee4e7b0](https://github.com/sjonabok/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720). `books/images.csv` records source page links and `books/charts.csv` records plate, region, reader measurements and review status. The historical designs are public domain. This dataset links to the Koninklijke Bibliotheek scans, whose redistribution terms are unverified.
 
 [Full-resolution reread report and candidates](review/full-resolution/README.md).
