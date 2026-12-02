@@ -2,7 +2,7 @@
 
 First draft with 47 existing stitch grids from Sjónabók’s reading of the Koninklijke Bibliotheek copy. The chart ledger includes 52 candidate readings marked `redo`.
 
-- [TXT gallery](https://sjonabok.github.io/sjonabok-data-latomus1607/)
+- [TXT gallery](https://sjonabok.github.io/data-latomus1607/)
 - [Source catalogue and references](metadata/README.md)
 - [Koninklijke Bibliotheek scan at Internet Archive](https://archive.org/details/latomus-1607-schon-newes-modelbuch-kb)
 - [Higher-resolution reread backlog](https://github.com/sjonabok/Sjonabok/issues/118)
